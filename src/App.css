@@ -1,0 +1,44 @@
+body {
+  font-family: 'Inter', sans-serif;
+  color: #111827;
+  
+}
+
+body, input, button {
+  font-family: 'Inter', sans-serif;
+}
+
+h2, h3, h4, h5 {
+  color: #111827;
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.btn-primary {
+  background-color: #635BFF;
+  border: none;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #4E47D0;
+  transform: translateY(-2px);
+}
+
+.table {
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table th {
+  background-color: #635BFF;
+  color: #fff;
+}
+
+.table tbody tr:hover {
+  background-color: #F3F3FF;
+}

@@ -1,0 +1,23 @@
+.payment-card {
+  max-width: 400px;
+  border-radius: 15px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.payment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.btn-pay {
+  padding: 0.75rem 1.5rem;
+  font-weight: bold;
+  border-radius: 50px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.btn-pay:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(50deg,rgba(44, 99, 44, 1) 0%, rgba(11, 43, 11, 1) 73%);
+}

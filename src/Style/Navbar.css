@@ -1,0 +1,47 @@
+/* Navbar background gradient + shadow */
+.navbar-custom {
+  /* background: linear-gradient(90deg, #1e3c72, #050e1c); */
+  background: linear-gradient(90deg,rgba(30, 60, 114, 1) 0%, rgba(5, 14, 28, 1) 50%);
+  padding: 0.8rem 1rem;
+}
+
+/* Hover effect for links */
+.navbar-nav .nav-link {
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s, transform 0.2s;
+}
+
+.navbar-nav .nav-link:hover {
+  color: #ffd700;
+}
+
+/* Brand styling */
+.navbar-brand {
+  letter-spacing: 1px;
+  transition: transform 0.2s;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+/* Button style */
+.btn-outline-danger {
+  border-radius: 25px;
+  padding: 0.35rem 1rem;
+  transition: all 0.3s;
+}
+
+.btn-outline-danger:hover {
+  background-color: #ff4d4d;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* Cart badge */
+.navbar .badge {
+  font-size: 0.7rem;
+  border-radius: 50%;
+  padding: 0.3em 0.5em;
+}

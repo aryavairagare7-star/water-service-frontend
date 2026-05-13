@@ -1,0 +1,39 @@
+.btn-outline-primary {
+    border-radius: 25px;
+    transition: all 0.5s ease;
+}
+
+.btn-outline-primary:hover {
+    background: linear-gradient(50deg,rgba(0, 123, 255, 1) 0%, rgba(6, 28, 69, 1) 70%);
+}
+
+.btn-outline-danger {
+    border-radius: 25px;
+    transition: all 0.5s ease;
+}
+
+.btn-outline-danger:hover {
+    background: linear-gradient(50deg,rgba(220, 53, 69, 1) 0%, rgba(59, 16, 16, 1) 73%);
+}
+
+.btn-outline-success{
+    border-radius: 25px;
+    transition: all 0.5s ease;
+}
+
+.btn-outline-success:hover {
+    background: linear-gradient(50deg,rgba(44, 99, 44, 1) 0%, rgba(11, 43, 11, 1) 73%);
+}
+
+
+.card {
+    border-width: 2px;
+}
+
+.card:hover {
+    /* transform: scale(1.03); */
+    transition: 0.5s ease-in-out;
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 19px 38px, 
+              rgba(0, 0, 0, 0.30) 0px 15px 12px;
+
+}
